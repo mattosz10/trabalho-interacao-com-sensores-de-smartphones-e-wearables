@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monitor de Áudio</string>
+    <string name="screen_title">Saídas de áudio</string>
+    <string name="screen_subtitle">Dispositivos disponíveis no relógio</string>
+    <string name="section_status">STATUS</string>
+    <string name="section_outputs">DISPOSITIVOS ENCONTRADOS</string>
+    <string name="section_playback">REPRODUÇÃO</string>
+    <string name="checking_status">Verificando dispositivos…</string>
+    <string name="audio_feature_available">Recurso de saída de áudio: disponível</string>
+    <string name="audio_feature_unavailable">Recurso de saída de áudio: não declarado pelo dispositivo</string>
+    <string name="speaker_status">Alto-falante integrado: %1$s</string>
+    <string name="a2dp_status">Bluetooth A2DP: %1$s</string>
+    <string name="bluetooth_status">Saída Bluetooth: %1$s</string>
+    <string name="bluetooth_le_status">Bluetooth LE: %1$s</string>
+    <string name="available">Disponível</string>
+    <string name="not_detected">Não detectado</string>
+    <string name="no_outputs_found">O sistema não retornou saídas de áudio conectadas.</string>
+    <string name="refresh">Atualizar status</string>
+    <string name="open_bluetooth_settings">Conectar fone Bluetooth</string>
+    <string name="bluetooth_settings_unavailable">As configurações Bluetooth não estão disponíveis neste dispositivo.</string>
+    <string name="playback_idle">Nenhum áudio em reprodução.</string>
+    <string name="play_audio">Reproduzir áudio de teste</string>
+    <string name="stop_audio">Parar reprodução</string>
+    <string name="no_audio_output_for_playback">Nenhuma saída de áudio foi detectada.</string>
+    <string name="audio_load_failed">Não foi possível carregar o áudio.</string>
+    <string name="playback_running">Reproduzindo áudio de teste.</string>
+    <string name="playback_finished">Reprodução concluída.</string>
+    <string name="playback_stopped">Reprodução interrompida.</string>
+    <string name="playback_error">Não foi possível reproduzir o áudio.</string>
+</resources>
